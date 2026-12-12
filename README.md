@@ -1,5 +1,7 @@
 # Szip (Shenya)
 
+![Szip](docs/szip.png)
+
 An open-source compression and decompression tool with high-speed compression and decompression, using the custom `.sz` extension.
 
 Supports drag-and-drop for batch files and folders, adjustable compression levels, streaming processing for large files, and low memory usage.
