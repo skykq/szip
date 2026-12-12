@@ -47,3 +47,5 @@ py -3.9 -m venv .venv
 Szip's own code is under the [MIT License](LICENSE).
 
 The bundled compression library is under the BSD License. See [LICENSE-zstd.txt](LICENSE-zstd.txt) and [NOTICE.txt](NOTICE.txt).
+
+Other bundled components are listed in [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).

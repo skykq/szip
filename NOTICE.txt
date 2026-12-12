@@ -1,3 +1,5 @@
 Szip includes a compression library under the BSD License.
 Copyright and license terms are in LICENSE-zstd.txt.
 Do not use the upstream organization's name to endorse this software.
+
+Other bundled components and their license terms are in THIRD-PARTY-NOTICES.txt.
