@@ -2,16 +2,16 @@
 
 ![Szip](docs/szip.png)
 
-An open-source compression and decompression tool with high-speed compression and decompression, using the custom `.sz` extension.
+An open-source tool that compresses and extracts files on Windows. Archives use the custom `.sz` extension.
 
 Supports drag-and-drop for batch files and folders, adjustable compression levels, streaming processing for large files, and low memory usage.
 
 ## Features
 
-- Extremely fast decompression
+- Compresses and extracts `.sz` archives
 - Custom `.sz` format, validated via magic bytes instead of relying solely on file extensions
 - Graphical user interface with drag-and-drop support
-- Tunable compression levels: Fast / Balanced / High Quality / Maximum
+- Tunable compression levels: Fast / Balanced / High / Maximum
 - Open source, freely buildable and redistributable
 
 ## Comparison

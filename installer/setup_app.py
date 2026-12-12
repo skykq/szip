@@ -519,9 +519,7 @@ def uninstall_script(dest: Path, language: str) -> str:
         f'files.DeleteFile shell.SpecialFolders("Programs") & "\\{name}\\{name}.lnk", True\r\n'
         f'files.DeleteFile shell.SpecialFolders("Programs") & "\\{name}\\{tr(language, "uninstall_link")}.lnk", True\r\n'
         f'files.DeleteFolder shell.SpecialFolders("Programs") & "\\{name}", True\r\n'
-        'files.DeleteFile shell.SpecialFolders("Desktop") & "\\灵匣.lnk", True\r\n'
         'shell.Run "reg delete ""HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\Szip"" /f", 0, True\r\n'
-        'shell.Run "reg delete ""HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\灵匣"" /f", 0, True\r\n'
         'shell.Run "reg delete ""HKCU\\Software\\szip"" /f", 0, True\r\n'
         'shell.Run "reg delete ""HKCU\\Software\\Classes\\*\\shell\\Szip"" /f", 0, True\r\n'
         'shell.Run "reg delete ""HKCU\\Software\\Classes\\Directory\\shell\\Szip"" /f", 0, True\r\n'
@@ -545,11 +543,10 @@ def create_shortcut(dest: Path, desktop: bool, start_menu: bool, language: str) 
     script = f"""
 $shell = New-Object -ComObject WScript.Shell
 $desktopLink = Join-Path {ps(desktop_dir)} {ps(name + '.lnk')}
-$oldDesktop = Join-Path {ps(desktop_dir)} '灵匣.lnk'
 $menuDir = {ps(programs)}
 $menuLink = Join-Path $menuDir {ps(name + '.lnk')}
 $removeLink = Join-Path $menuDir {ps(remove_name + '.lnk')}
-foreach ($link in @($desktopLink, $oldDesktop, $menuLink, $removeLink)) {{
+foreach ($link in @($desktopLink, $menuLink, $removeLink)) {{
   if (Test-Path -LiteralPath $link) {{ Remove-Item -LiteralPath $link -Force }}
 }}
 if ({'$true' if desktop else '$false'}) {{
