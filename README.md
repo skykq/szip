@@ -14,17 +14,19 @@ Supports drag-and-drop for batch files and folders, adjustable compression level
 
 ## Comparison
 
-Same computer, same source: the folder `test` (8.34 GB), measured on 13 December 2026. Szip used Balanced level 3. The 7-Zip and WinRAR levels were not shown on the result screens.
+Same computer, same source: the folder `test` (8.34 GB), measured on 13 December 2026. Szip’s default level is 3 (Balanced). Levels 6 (High) and 10 (Maximum) were measured on the same folder. The 7-Zip and WinRAR levels were not shown on the result screens.
 
-| Tool | Time | Speed | Archive size | Size relative to the original |
-| --- | --- | --- | --- | --- |
-| Szip | 30.73 s | 278 MB/s | 8.14 GB | 97.6% |
-| 7-Zip | 10 min 16 s | 13 MB/s | 7570 MB | 88% |
-| WinRAR | 27 min 19 s | — | — | 90% |
+| Tool | Level | Time | Speed | Archive size | Size relative to the original |
+| --- | --- | --- | --- | --- | --- |
+| Szip | 3 Balanced (default) | 30.73 s | 278 MB/s | 8.14 GB | 97.6% |
+| Szip | 6 High | 40.46 s | 211 MB/s | 8.04 GB | 96.4% |
+| Szip | 10 Maximum | 88.98 s | 96.0 MB/s | 7.79 GB | 93.4% |
+| 7-Zip | not shown | 10 min 16 s | 13 MB/s | 7570 MB | 88% |
+| WinRAR | not shown | 27 min 19 s | — | — | 90% |
 
 WinRAR closes its progress window when it finishes. The last frame showed 99% and no time remaining, then the window disappeared. The 90% figure is the ratio shown on that frame. WinRAR did not show a separate final file size.
 
-On this file, Szip finished about 20 times faster than 7-Zip and about 50 times faster than WinRAR. 7-Zip produced the smallest archive.
+At the default level, Szip finished about 20 times faster than 7-Zip. At Maximum, it still finished in about 89 seconds, about 7 times faster than 7-Zip and about 18 times faster than WinRAR. 7-Zip produced the smallest archive.
 
 ## Download
 
