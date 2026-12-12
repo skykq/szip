@@ -16,6 +16,26 @@ Supports drag-and-drop for batch files and folders, adjustable compression level
 
 Same computer, same source: the folder `test` (8.34 GB), measured on 13 December 2026. Szip’s default level is 3 (Balanced). Levels 6 (High) and 10 (Maximum) were measured on the same folder. The 7-Zip and WinRAR levels were not shown on the result screens.
 
+Szip, Balanced level 3:
+
+![Szip Balanced level 3](docs/comparison/szip-balanced.png)
+
+Szip, High level 6:
+
+![Szip High level 6](docs/comparison/szip-high.png)
+
+Szip, Maximum level 10:
+
+![Szip Maximum level 10](docs/comparison/szip-maximum.png)
+
+7-Zip:
+
+![7-Zip result](docs/comparison/7zip.png)
+
+WinRAR, last frame before the window closed:
+
+![WinRAR result](docs/comparison/winrar.png)
+
 | Tool | Level | Time | Speed | Archive size | Size relative to the original |
 | --- | --- | --- | --- | --- | --- |
 | Szip | 3 Balanced (default) | 30.73 s | 278 MB/s | 8.14 GB | 97.6% |
