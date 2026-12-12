@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+build/pyi/
+build/pyi-setup/
+build/payload.zip
+build/szip-preview.png
+dist/
+wheels/
+*.exe
+error.log
+settings.json
+.idea/
+.vs/

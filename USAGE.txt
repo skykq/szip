@@ -1,0 +1,23 @@
+Szip
+Compress and extract files. Archive extension: .sz
+
+Setup
+  Double-click szip.exe.
+  Choose a language on the first page.
+  Next, Install, and Cancel are at the bottom of the window.
+  Setup does not need an administrator password. It installs for the current user.
+
+Open
+  Use the Szip icon on the Start menu or the desktop.
+  Drop files into the box at the top. Releasing them starts compression.
+  Right-click a file to compress or extract with Szip.
+
+Use
+  Add files or folders. A drop on the top box compresses immediately. A drop on the list only adds items.
+  Compress and Extract are at the bottom of the window.
+  Finished archives use the .sz extension.
+  Extract overwrites a file that already has the same name.
+
+Uninstall
+  Windows Settings, Apps, Szip, Uninstall.
+  Or use Uninstall Szip in the Start menu.
